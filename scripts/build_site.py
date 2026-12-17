@@ -312,7 +312,7 @@ def page_about():
 <h2 class="group-title">🧑‍💻 프리랜서 3.3%·종합소득세</h2><p class="lead">3.3%는 소득세 3%와 지방소득세 0.3%입니다. 정산은 연 수입에 경비율(30·50·70% 가정)을 적용한 사업소득금액에서 본인 기본공제 150만 원을 뺀 과세표준에 기본세율을 적용하고 표준세액공제 7만 원, 지방소득세 10%를 반영했습니다. 국민연금·건강보험료 소득공제, 부양가족, 기장세액공제는 반영하지 않아 실제 환급액은 더 클 수 있습니다.</p>
 <h2 class="group-title">🧮 부가가치세</h2><p class="lead">일반과세자 세율 10% 기준이며 간이과세자의 업종별 부가가치율 계산은 반영하지 않았습니다.</p>
 <h2 class="group-title">⚠️ 한계</h2><p class="lead">이 사이트의 계산은 일반 규정에 따른 참고용 추정입니다. 개인별 감면·중과·비과세, 재산 평가, 가산세, 지방자치단체 조례 등에 따라 실제 세액은 달라지며 세법은 수시로 개정됩니다. 신고·납부 전에 국세청 홈택스, 위택스 모의계산과 세무 전문가 상담으로 확인하세요.</p>
-<h2 class="group-title">📬 문의·정정</h2><p class="lead">오류 제보는 <a href="mailto:ingmaster83@gmail.com">ingmaster83@gmail.com</a> 으로 보내 주세요.</p>
+<h2 class="group-title">📬 문의·정정</h2><p class="lead">오류 제보는 <a href="mailto:wooahouse02@gmail.com">wooahouse02@gmail.com</a> 으로 보내 주세요.</p>
 """
     write("/about/", layout("/about/", "계산 기준 — 적용한 세율·공제와 한계", "우아세금이 적용한 취득세·증여세·상속세·재산세 세율과 공제, 계산의 한계를 공개합니다.", body, None, [("홈", "/"), ("계산 기준", "/about/")]), "0.5")
 
@@ -322,7 +322,7 @@ def page_privacy():
 <p class="lead">우아세금(wooatax.wooahouse.com, 이하 “서비스”)은 회원가입·로그인을 요구하지 않으며 이용자의 개인정보를 직접 수집하지 않습니다. 계산기에 입력한 값은 브라우저 안에서만 처리되고 서버로 전송되지 않습니다.</p>
 <h3>자동 수집 정보</h3><p class="lead">서비스 개선을 위해 Google Analytics로 방문자 수·페이지뷰 등 익명 통계를 수집하며, Google AdSense와 쿠팡 파트너스는 맞춤 광고를 위해 쿠키를 사용할 수 있습니다. 쿠키는 브라우저 설정에서 비활성화할 수 있습니다. (<a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>, <a href="https://policies.google.com/technologies/ads">Google 광고 정책</a>)</p>
 <h3>쿠팡 파트너스</h3><p class="lead">일부 페이지에는 쿠팡 파트너스 활동의 일환으로 광고가 포함되어 있으며 이에 따른 수수료를 제공받을 수 있습니다.</p>
-<h3>문의</h3><p class="lead"><a href="mailto:ingmaster83@gmail.com">ingmaster83@gmail.com</a></p>
+<h3>문의</h3><p class="lead"><a href="mailto:wooahouse02@gmail.com">wooahouse02@gmail.com</a></p>
 <p class="note">최종 수정일: 2026년 10월 21일</p>
 """
     write("/privacy/", layout("/privacy/", "개인정보처리방침", "우아세금 개인정보처리방침", body, None, [("홈", "/"), ("개인정보처리방침", "/privacy/")]), sitemap=False)
